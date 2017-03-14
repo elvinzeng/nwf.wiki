@@ -1,0 +1,34 @@
+# Welcome to the nwf wiki!
+nwf is a simple and easy-to-use MVC framework for NPL Web application. Just a simple encapsulates of [NPL Server Page](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer). If you are familiar with the jsp/servlet or asp.net mvc, you'll like this. Before start to create you nwf application, you should read [NPL Server Page wiki](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer). 
+
+# Quick start
+## Create Project
+You only need to run the following command:  
+* ~ $ cd ~/workspace
+* ~/workspace $ curl -O https://raw.githubusercontent.com/elvinzeng/nwf/master/nwf_init.sh
+* ~/workspace $ sh ./nwf_init.sh "project-name"  
+
+Then, this script will use parameter "project-name" to create a directoty as project root directory, it will generate the necessary directory structure and the basic file automatically.  
+tips: you can use git-bash to run script if you are Windows user.  
+## Run Web Server
+* Linux: sh start.sh
+* Windows: run update_packages.sh and then run start_win.bat
+* Access "http://localhost:8099/ ". "it works!" means web application is start success.
+
+# Topic guides
+* create project
+* request mappings
+* controller
+* validation
+* session
+* filter
+* settings
+* view template
+* utils
+* database access
+
+# See Also
+* [NPL](https://github.com/LiXizhi/NPLRuntime) - Neural Parallel Language
+* [NPLPackages main](https://github.com/NPLPackages/main) - NPL Common Lua library
+* [lua-resty-template](https://github.com/bungle/lua-resty-template) — Templating Engine
+* [lua-resty-validation](https://github.com/bungle/lua-resty-validation) — Validation and filtering library
