@@ -13,7 +13,7 @@ tips: you can use git-bash to run script if you are Windows user.
 ├── npl_packages                 --> npl packages root directory
 │   ├── main                     --> root dir of NPL main package
 │   └── nwf                      --> root dir of nwf package
-├── pack.sh                      --> compress application source code to .tar.gz file.
+├── pack.sh                      --> compress application source code to .tar.gz file
 ├── restart_debug.sh             --> restart webserver(linux)
 ├── shutdown.sh                  --> shutdown webserver(linux)
 ├── start.sh                     --> start webserver(linux)
