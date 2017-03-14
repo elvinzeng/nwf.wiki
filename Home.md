@@ -19,7 +19,7 @@ tips: you can use git-bash to run script if you are Windows user.
 # Topic guides
 * [create project](https://github.com/elvinzeng/nwf/wiki/create-nwf-application)
 * [request mappings](https://github.com/elvinzeng/nwf/wiki/request-mappings)
-* controller
+* [controller](https://github.com/elvinzeng/nwf/wiki/controller)
 * validation
 * session
 * filter
