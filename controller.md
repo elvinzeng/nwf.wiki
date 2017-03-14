@@ -11,6 +11,7 @@ A function of a Controller we call it action. Every action has a parameter "ctx"
 }
 ```
 # return value of action
+The type and number of return value decide witch type of response will render.
 ## return a view
 www/controller/DemoController.lua
 ```lua
