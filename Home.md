@@ -28,7 +28,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * database access
 
 # See Also
-* [NPL](https://github.com/LiXizhi/NPLRuntime) - Neural Parallel Language
-* [NPLPackages main](https://github.com/NPLPackages/main) - NPL Common Lua library
+* [NPL](https://github.com/LiXizhi/NPLRuntime) — Neural Parallel Language
+* [NPLPackages main](https://github.com/NPLPackages/main) — NPL Common Lua library
 * [lua-resty-template](https://github.com/bungle/lua-resty-template) — Templating Engine
 * [lua-resty-validation](https://github.com/bungle/lua-resty-validation) — Validation and filtering library
