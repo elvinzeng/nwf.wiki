@@ -16,7 +16,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * Access "http://localhost:8099/ ". "it works!" means web application is start success.
 
 # Topic guides
-* create project
+* [create project](https://github.com/elvinzeng/nwf/wiki/create-nwf-application)
 * request mappings
 * controller
 * validation
