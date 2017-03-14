@@ -32,3 +32,23 @@ tips: you can use git-bash to run script if you are Windows user.
     ├── webapp.lua               --> framework core module
     └── webserver.config.xml     --> NPL WebServer config file
 </pre>
+
+# modify configurations
+```xml
+  <config>
+    <string name='DEV_MODE'>debug</string>
+    <table name='db'>
+      <string name='host'>localhost</string>
+      <string name='user_name'>postgres</string>
+      <string name='user_password'>123456</string>
+      <string name='database'>test</string>
+      <string name='port'>5432</string>
+    </table>
+  </config>
+
+```
+
+# Run Web Server
+* Linux: sh start.sh
+* Windows: run update_packages.sh and then run start_win.bat
+* Access "http://localhost:8099/ ". "it works!" means web application is start success.
