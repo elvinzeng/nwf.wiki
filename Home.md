@@ -23,7 +23,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * [validation](https://github.com/elvinzeng/nwf/wiki/validation)
 * [filter](https://github.com/elvinzeng/nwf/wiki/filter)
 * settings
-* view template
+* [view template](https://github.com/elvinzeng/nwf/wiki/view-template)
 * database access
 
 # See Also
