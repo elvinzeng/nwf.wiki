@@ -24,7 +24,6 @@ tips: you can use git-bash to run script if you are Windows user.
 * [filter](https://github.com/elvinzeng/nwf/wiki/filter)
 * settings
 * view template
-* utils
 * database access
 
 # See Also
