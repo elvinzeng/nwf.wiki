@@ -94,4 +94,13 @@ function payService.test(tb, callback)
 		);
 end
 ```
+## redirect
+www/controller/DemoController.lua
+```lua
+local demoController = commonlib.gettable("nwf.controllers.DemoController");
 
+-- send recirect
+function demoController.testRedirect(ctx)
+        return "redirect:/demo/sayHello";
+end
+```
