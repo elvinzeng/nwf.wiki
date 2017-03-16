@@ -27,7 +27,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * [filter](https://github.com/elvinzeng/nwf/wiki/filter)
 * settings
 * [view template](https://github.com/elvinzeng/nwf/wiki/view-template)
-* database access
+* [database access](https://github.com/elvinzeng/nwf/blob/master/doc/en/database-access.md)
 
 # See Also
 * [NPL](https://github.com/LiXizhi/NPLRuntime) — Neural Parallel Language
