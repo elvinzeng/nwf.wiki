@@ -21,7 +21,7 @@ tips: you can use git-bash to run script if you are Windows user.
 ├── shutdown.sh                  --> shutdown webserver(linux)
 ├── start.sh                     --> start webserver(linux)
 ├── start_win.bat                --> start webserver(Windows)
-├── update_packages.sh           --> restart webserver(linux and Windows)
+├── update_packages.sh           --> update packages(linux and Windows)
 └── www                          --> web application source code root dir.
     ├── controller               --> controllers
     │   ├── DemoController.lua
