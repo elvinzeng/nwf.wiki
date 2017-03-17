@@ -17,8 +17,8 @@ end
 # special variables
 | variables           | description          |
 | ------------------- | ------------------ |
-| requestContext    | request Context object|
-| ctx    | alias of request Context object|
+| requestContext    | request context object|
+| ctx    | alias of request context object|
 | session    | session object|
 | request    | current request object|
 | response    | current response object|
