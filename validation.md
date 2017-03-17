@@ -50,5 +50,6 @@ function userValidator.login(params, req)
 	return true;
 end
 ```
+you can also directory access [special variables](https://github.com/elvinzeng/nwf/wiki/special-variables).
 # return value
 first return value is 'isValid', second return value is 'fields', it is a table that carries error messages.
