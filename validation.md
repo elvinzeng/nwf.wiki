@@ -42,5 +42,13 @@ you can validate parameters by you self or use [resty-validation](https://github
 ```lua
 local validation = nwf.validation;
 ```  
+the second parameter of validator function is request object.
+```lua
+-- @param params: request parameters
+-- @param req: http request object
+function userValidator.login(params, req)
+	return true;
+end
+```
 # return value
 first return value is 'isValid', second return value is 'fields', it is a table that carries error messages.
