@@ -104,3 +104,5 @@ function demoController.testRedirect(ctx)
         return "redirect:/demo/sayHello";
 end
 ```
+## special variables
+you can also directory access [special variables](https://github.com/elvinzeng/nwf/wiki/special-variables).
