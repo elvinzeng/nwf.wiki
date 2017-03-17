@@ -24,6 +24,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * [request mappings](https://github.com/elvinzeng/nwf/wiki/request-mappings)
 * [controller](https://github.com/elvinzeng/nwf/wiki/controller)
 * [validation](https://github.com/elvinzeng/nwf/wiki/validation)
+* [special variables](https://github.com/elvinzeng/nwf/wiki/special-variables)
 * [filter](https://github.com/elvinzeng/nwf/wiki/filter)
 * settings
 * [view template](https://github.com/elvinzeng/nwf/wiki/view-template)
