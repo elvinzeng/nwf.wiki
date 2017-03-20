@@ -4,7 +4,7 @@ www/controller/DemoController.lua
 local demoController = commonlib.gettable("nwf.controllers.DemoController");
 
 -- http://localhost:8099/demo/sayHello
-function demoController.test(ctx)
+function demoController.sayHello(ctx)
 	return "test", {message = "Hello, Elvin!"};
 end
 ```
