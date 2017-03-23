@@ -26,7 +26,7 @@ tips: you can use git-bash to run script if you are Windows user.
 * [validation](https://github.com/elvinzeng/nwf/wiki/validation)
 * [special variables](https://github.com/elvinzeng/nwf/wiki/special-variables)
 * [filter](https://github.com/elvinzeng/nwf/wiki/filter)
-* settings
+* [settings](https://github.com/elvinzeng/nwf/wiki/settings)
 * [view template](https://github.com/elvinzeng/nwf/wiki/view-template)
 * [database access](https://github.com/elvinzeng/nwf/blob/master/doc/en/database-access.md)
 
