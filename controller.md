@@ -7,7 +7,7 @@ A function of a Controller we call it action. Every action has a parameter "ctx"
     request = {},
     response = {}, 
     session = {id = "xxxxxxx"},
-    validation = {isValid = false, errors = {}, isEnabled = true}
+    validation = {isValid = false, fields = {}, isEnabled = true}
 }
 ```
 # return value of action
