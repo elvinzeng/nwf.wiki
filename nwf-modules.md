@@ -1,4 +1,4 @@
-# what is nwf modules
+# what is nwf module
 In order to reuse the business function module, we abstract a concept that called nwf module. A nwf module is a software package that can be manage by framework and reuse between projects.
 # helloworld module
 To demonstrate the nwf module functions, we gives an example here. The helloworld module.  
@@ -62,6 +62,59 @@ elvin@elvin-idreamtech ~/temp/nwf/demoproject $ cat module_source_repos.conf
 nwfModules git@git.idreamtech.com.cn:rddept/nwfModules.git
 nwfm git@git.xxxx.com:rddept/nwfm.git
 ```
-You can add multiple modules source, therefore only need to add more lines of configuration to the configuration file. Each line corresponds to a module source. Each line is divided into two fields, with a space division. The first field is repository name, the second field is the path of the repository. Repository name will decide the directory name of repository in project, this is not allowed to repeat, so we suggest repository name consistent with repository name on url. In order to avoid making mistakes, pay attention to using the newline of Unix style at configuration file, encoding to utf-8. If it is operating under Windows, please use the text editor for programmers, such as notepad++.
+You can add multiple modules source, therefore only need to add more lines of configuration to the configuration file. Each line corresponds to a module source. Each line is divided into two fields, with a space division. The first field is repository name, the second field is the path of the repository. If the first character is '#', this line will be a comment line. Repository name will decide the directory name of repository in project, this is not allowed to repeat, so we suggest repository name consistent with repository name on url. In order to avoid making mistakes, pay attention to using the newline of Unix style at configuration file, encoding to utf-8. If it is operating under Windows, please use the text editor for programmers, such as notepad++.
 Then, run the script again with option '-a'. Now you can see all the new data.
 # create module
+First, create a nwf application. Then, create a directory in "WWW/modules" directory, the directory is module name. Here in the helloworld module, for example. Directory "WWW/modules/" file structure is as follows:   
+<pre>
+.
+└── helloworld                     --> module root directory
+    ├── del.sh                     --> module uninstall script(optional)
+    ├── desc.txt                   --> description info of module(optional)
+    ├── hello.html                 --> demo
+    ├── dependencies.conf          --> dependencies(optional)
+    ├── HelloModController.lua     --> demo
+    ├── HelloModValidator.lua      --> demo
+    ├── init.lua                   --> initializer of module(required)
+    └── install.sh                 --> module install script(optional)
+</pre>
+install.sh
+```shell
+#!/bin/bash
+
+echo helloworld module install...
+
+mkdir ../../view/helloworld
+cp hello.html ../../view/helloworld
+```
+del.sh  
+```shell
+#!/bin/bash
+
+echo helloworld module delete...
+
+rm ../../view/helloworld/hello.html
+rmdir ../../view/helloworld
+```
+desc.txt
+```shell
+elvin@elvin-idreamtech ~/temp/nwf/demoproject/www/modules/helloworld $ cat desc.txt
+A demo module for nwf.
+```
+init.lua
+```lua
+--
+-- init script for helloworld module
+-- Author: elvin
+-- Date: 17-3-24
+-- Time: 10:46
+-- desc: this script will be load at mvc framework loaded..
+--
+
+print("helloworld module init...");
+
+NPL.load("(gl)www/modules/helloworld/HelloModController.lua");
+NPL.load("(gl)www/modules/helloworld/HelloModValidator.lua");
+```
+In addition, file dependencies.conf under the module root directory is also a special files. This is a plain text file which specified dependency modules. The format of this file is simple, just need to write a module name in each line. Utf-8, newline style use Unix style.
+# publish module
