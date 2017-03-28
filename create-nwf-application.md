@@ -27,11 +27,14 @@ tips: you can use git-bash to run script if you are Windows user.
 ├── start_win_auto_update.sh     --> run webserver and auto update packages(Windows)
 ├── update_packages.sh           --> update packages(linux and Windows)
 └── www                          --> web application source code root dir.
+    ├── app_initialized.lua      --> this script will run after website started
     ├── controller               --> controllers
     │   ├── DemoController.lua
     │   └── RootController.lua
     ├── mvc_settings.lua         --> framework init file, used as a config file.
     ├── router.lua               --> framework core module
+    ├── modules                  --> root dir of nwf modules
+    ├── static                   --> root dir of css,js,fonts
     ├── validator                --> validators
     │   └── DemoValidator.lua
     ├── view                     --> templates
