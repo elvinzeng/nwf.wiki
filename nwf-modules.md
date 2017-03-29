@@ -54,9 +54,9 @@ options:
 ```
 now, we provide these parameters. but we may add some parameters or options. remember if you want to get latest help info, run script directly and find in output info.
 # configuration of module source
-Module has two possible sources, one is the NWF built-in module, the other is the user's own private module source.  
+Module has two possible sources, one is the nwf built-in module, the other is the user's own private module source.  
 Here is how to configure the private source module.  
-Modify file module_source_repos.confproject under the root directory of project, change the following configuration:   
+Modify file module_source_repos.conf under the root directory of project, change the following configuration:   
 ```shell
 elvin@elvin-idreamtech ~/temp/nwf/demoproject $ cat module_source_repos.conf
 nwfModules git@git.idreamtech.com.cn:rddept/nwfModules.git
@@ -65,7 +65,7 @@ nwfm git@git.xxxx.com:rddept/nwfm.git
 You can add multiple modules source, therefore only need to add more lines of configuration to the configuration file. Each line corresponds to a module source. Each line is divided into two fields, with a space division. The first field is repository name, the second field is the path of the repository. If the first character is '#', this line will be a comment line. Repository name will decide the directory name of repository in project, this is not allowed to repeat, so we suggest repository name consistent with repository name on url. In order to avoid making mistakes, pay attention to using the newline of Unix style at configuration file, encoding to utf-8. If it is operating under Windows, please use the text editor for programmers, such as notepad++.
 Then, run the script again with option '-a'. Now you can see all the new data.
 # create module
-First, create a nwf application. Then, create a directory in "WWW/modules" directory, the directory is module name. Here in the helloworld module, for example. Directory "WWW/modules/" file structure is as follows:   
+First, create a nwf application. Then, create a directory in "www/modules" directory, the directory is module name. Here in the helloworld module, for example. Directory "www/modules/" file structure is as follows:   
 <pre>
 .
 └── helloworld                     --> module root directory
@@ -116,5 +116,10 @@ print("helloworld module init...");
 NPL.load("(gl)www/modules/helloworld/HelloModController.lua");
 NPL.load("(gl)www/modules/helloworld/HelloModValidator.lua");
 ```
-In addition, file dependencies.conf under the module root directory is also a special files. This is a plain text file which specified dependency modules. The format of this file is simple, just need to write a module name in each line. Utf-8, newline style use Unix style.
+File dependencies.conf under the module root directory is a special files. This is a plain text file which specified dependency modules. The format of this file is simple, just need to write a module name in each line. Utf-8, newline style use Unix style.  
+Attention: You need to select a globally unique name for you module, to avoid the error.
 # publish module
+## publish as a framework built-in module
+Commit you directory helloworld of module to directory nwf_modules under the root directory of repository of nwf project, and then send a pull request.
+## publish to private module source
+Commit you directory helloworld of module to directory nwf_modules under the root directory of repository of your private modules project.
