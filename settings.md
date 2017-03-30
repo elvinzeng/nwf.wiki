@@ -1,6 +1,6 @@
 # settings
 ## www/mvc_settings.lua
-nwf settings should be set in www/mvc_settings.lua. this file will load while framework loading.
+nwf settings should be set in www/mvc_settings.lua. this file will load while framework loading and it load before modules loading.
 ### e.g.
 ```lua
 local nwf = commonlib.gettable("nwf");
