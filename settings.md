@@ -1,13 +1,30 @@
 # settings
-nwf settings should be set in www/mvc_settings.lua.
-# e.g.
+## www/mvc_settings.lua
+nwf settings should be set in www/mvc_settings.lua. this file will load while framework loading.
+### e.g.
 ```lua
 local nwf = commonlib.gettable("nwf");
 local config = commonlib.gettable("nwf.config");
 
 config.echoDebugInfo = true;  -- 是否在页面上显示调试信息
 ```
-# properties
+### properties
 | name           | value| type | desc |
 | ------------------- | ------------------ | ------------ |------------ |
 | nwf.config.echoDebugInfo | true/false | boolean | set true to enable echo of debug info in response stream |
+## www/app_initialized.lua
+this file will load after framework loaded and web server started.
+### e.g.
+```lua
+------------------------------------------------------------------
+--      desc: 服务器、框架完全加载之后的处理脚本
+--      author: zenghui
+--      date: 2017-3-27
+--      attention: 网站启动时将自动执行此文件一次。
+--      注意此文件执行之时服务器、框架、模块已经完全加载完毕。
+--      可以在这个文件里加入一些业务脚本
+--	e.g. NPL.load("(gl)www/service/xxx.lua");
+------------------------------------------------------------------
+
+print("nwf application starting completed.");
+```
