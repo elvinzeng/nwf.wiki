@@ -1,7 +1,7 @@
 # concept
 filter is a function that can do something before or after handle http request. it is the same as jsp filter, .NET http module, nodejs and django middleware.
 # define
-you should register you filter in www/mvc_settings.lua like below:
+you should register you filter in www/app_initialized.lua like below:
 ```lua
 ------------------------------------------------------------------
 --  这里注册web应用的各种过滤器
