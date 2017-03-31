@@ -1,5 +1,5 @@
 # Welcome to the nwf wiki!
-nwf is a simple and easy-to-use MVC framework for NPL Web application. Just a simple encapsulates of [NPL Server Page](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer). If you are familiar with the jsp/servlet or asp.net mvc, you'll like this. Before start to create you nwf application, you should read [NPL Server Page wiki](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer).   
+nwf is a simple and easy-to-use MVC framework for NPL Web application. Just a simple encapsulates of [NPL Server Page](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer). If you are familiar with the jsp/servlet or asp.net mvc, you'll like it. Before start to create you nwf application, you should read [NPL Server Page wiki](https://github.com/LiXizhi/NPLRuntime/wiki/WebServer).   
 [Chinese document](https://github.com/elvinzeng/nwf/blob/master/doc/zh-hans/index.md)
 
 # Quick start
