@@ -10,3 +10,11 @@ The request mapping rule of nwf also adhere to the principle of convention over 
 | /aaa/bbb/ccc    | www/controller/aaa/BbbController.ccc(ctx); | /sys/config/update | www/controller/sys/ConfigController.update(ctx); |
 
 you can nested any layers of directory, framework will use the last two section of path to search function.
+# explicit register request mappings 
+```lua
+-- register request mapping
+-- @param requestPath: request path
+-- @param controllerFunc: function of controller
+-- @param validatorFunc: function of validator
+function nwf.registerRequestMapping(requestPath, controllerFunc, validatorFunc);
+```
