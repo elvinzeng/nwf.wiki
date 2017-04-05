@@ -104,5 +104,13 @@ function demoController.testRedirect(ctx)
         return "redirect:/demo/sayHello";
 end
 ```
+## explicit register controller 
+```lua
+-- register request mapping
+-- @param requestPath: request path
+-- @param controllerFunc: function of controller
+-- @param validatorFunc: function of validator
+function nwf.registerRequestMapping(requestPath, controllerFunc, validatorFunc);
+```
 ## special variables
 you can also directory access [special variables](https://github.com/elvinzeng/nwf/wiki/special-variables).
