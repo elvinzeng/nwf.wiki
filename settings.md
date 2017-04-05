@@ -12,6 +12,7 @@ config.echoDebugInfo = true;  -- 是否在页面上显示调试信息
 | name           | value| type | desc |
 | ------------------- | ------------------ | ------------ |------------ |
 | nwf.config.echoDebugInfo | true/false | boolean | set true to enable echo of debug info in response stream |
+| nwf.config.redirectToErrorPage | true/false | boolean | redirect to error page when errors happen if true, it only valid when nwf.config.echoDebugInfo set to false |
 ## www/app_initialized.lua
 this file will load after framework loaded and web server started.
 ### e.g.
