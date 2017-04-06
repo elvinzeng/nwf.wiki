@@ -125,6 +125,8 @@ end, function(params)
     -- return validation result here;
 end);
 ```
+you shoud put you global variables in `nwf.modules.moduleName`. e.g.:`nwf.modules.helloworld.xxx`,`nwf.modules.helloworld.constant`,`nwf.modules.helloworld.abc`.  
+
 File dependencies.conf under the module root directory is a special files. This is a plain text file which specified dependency modules. The format of this file is simple, just need to write a module name in each line. Utf-8, newline style use Unix style.  
 Attention: You need to select a globally unique name for you module, to avoid the error.
 # publish module
