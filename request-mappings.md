@@ -18,3 +18,12 @@ you can nested any layers of directory, framework will use the last two section 
 -- @param validatorFunc: function of validator
 function nwf.registerRequestMapping(requestPath, controllerFunc, validatorFunc);
 ```
+e.g. 
+```lua
+nwf.registerRequestMapping("/404", function(ctx)
+    return "test", {message = "Hello, Elvin!"};
+end, function(params) 
+    -- do validation here
+    -- return validation result here;
+end);
+```
