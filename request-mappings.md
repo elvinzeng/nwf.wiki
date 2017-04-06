@@ -20,7 +20,7 @@ function nwf.registerRequestMapping(requestPath, controllerFunc, validatorFunc);
 ```
 e.g. 
 ```lua
-nwf.registerRequestMapping("/404", function(ctx)
+nwf.registerRequestMapping("/aaa/bbb/ccc/ddd", function(ctx)
     return "test", {message = "Hello, Elvin!"};
 end, function(params) 
     -- do validation here
