@@ -116,6 +116,15 @@ print("helloworld module init...");
 NPL.load("(gl)www/modules/helloworld/HelloModController.lua");
 NPL.load("(gl)www/modules/helloworld/HelloModValidator.lua");
 ```
+you can [explicit register request mappings](https://github.com/elvinzeng/nwf/wiki/request-mappings) in init.lua or in your controller.
+```lua
+nwf.registerRequestMapping("/aaa/bbb/ccc/ddd", function(ctx)
+    return "test", {message = "Hello, Elvin!"};
+end, function(params) 
+    -- do validation here
+    -- return validation result here;
+end);
+```
 File dependencies.conf under the module root directory is a special files. This is a plain text file which specified dependency modules. The format of this file is simple, just need to write a module name in each line. Utf-8, newline style use Unix style.  
 Attention: You need to select a globally unique name for you module, to avoid the error.
 # publish module
