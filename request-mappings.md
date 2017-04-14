@@ -51,10 +51,10 @@ end);
 ```
 # explicit register request mappings in controller or validator file
 By default nwf will load validator and controller file until first request comming. So, it is impossible to explicit register validator or controller in your validator or controller file by default.  
-If you want to explicit register validator or controller in your validatoror controller file, you need to install "preload_controller_mod".
+If you want to explicit register validator or controller in your validatoror controller file, you need to install [module](https://github.com/elvinzeng/nwf/wiki/nwf-modules) "preload_controller_mod".
 
 ```shell
 $ ./nwf_module_manage.sh -i preload_controller_mod
 ```
 
-This module will search all controller and validator and preload it at website startup.
+This [module](https://github.com/elvinzeng/nwf/wiki/nwf-modules) will search all controller and validator and preload it at website startup.
