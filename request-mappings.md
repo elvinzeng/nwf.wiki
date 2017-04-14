@@ -56,3 +56,5 @@ If you want to explicit register validator or controller in your validatoror con
 ```shell
 $ ./nwf_module_manage.sh -i preload_controller_mod
 ```
+
+This module will search all controller and validator and preload it at website startup.
