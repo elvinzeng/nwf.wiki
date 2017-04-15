@@ -63,7 +63,16 @@ nwfModules git@git.idreamtech.com.cn:rddept/nwfModules.git
 nwfm git@git.xxxx.com:rddept/nwfm.git
 ```
 You can add multiple modules source, therefore only need to add more lines of configuration to the configuration file. Each line corresponds to a module source. Each line is divided into two fields, with a space division. The first field is repository name, the second field is the path of the repository. If the first character is '#', this line will be a comment line. Repository name will decide the directory name of repository in project, this is not allowed to repeat, so we suggest repository name consistent with repository name on url. In order to avoid making mistakes, pay attention to using the newline of Unix style at configuration file, encoding to utf-8. If it is operating under Windows, please use the text editor for programmers, such as notepad++.
-Then, run the script again with option '-a'. Now you can see all the new data.
+Then, run the script again with option '-a'. Now you can see all the new data.  
+
+In addition, each configuration line can have a third field. The third field is an optional field that specifies the branch of the module source repository. If not specified, the default is the master branch. 
+
+```shell
+elvin@elvin-idreamtech ~/temp/nwf/demoproject $ cat module_source_repos.conf
+nwfModules git@git.idreamtech.com.cn:rddept/nwfModules.git dev
+nwfm git@git.xxxx.com:rddept/nwfm.git dev
+```
+
 # create module
 First, create a nwf application. Then, create a directory in "www/modules" directory, the directory is module name. Here in the helloworld module, for example. Directory "www/modules/" file structure is as follows:   
 <pre>
