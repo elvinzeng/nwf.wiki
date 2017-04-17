@@ -13,6 +13,7 @@ tips: you can use git-bash to run script if you are Windows user.
 <pre>
 .                                --> project root directory                  
 ├── module_source_repos.conf     --> module source config file
+├── dependencies.conf            --> configure all dependencies of this project
 ├── npl_packages                 --> npl packages root directory
 │   ├── main                     --> root dir of NPL main package
 │   └── nwf                      --> root dir of nwf package
@@ -57,6 +58,24 @@ tips: you can use git-bash to run script if you are Windows user.
   </config>
 
 ```
+
+# Install all denpencies
+
+First, configure dependencies [module](https://github.com/elvinzeng/nwf/wiki/nwf-modules) of this project.
+
+```shell
+elvin@elvin-idreamtech ~/workspace/testnwf $ cat dependencies.conf 
+preload_controller_mod
+helloworld
+```
+
+Then, execute below command to install all dependences [module](https://github.com/elvinzeng/nwf/wiki/nwf-modules).
+
+```shell
+~ $ ./nwf_module_manage.sh -I
+```
+
+If you are not familiar with [module](https://github.com/elvinzeng/nwf/wiki/nwf-modules), you could skip this step and start server directly.
 
 # Run Web Server
 * Linux: sh start.sh
