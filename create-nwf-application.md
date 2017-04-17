@@ -14,6 +14,7 @@ tips: you can use git-bash to run script if you are Windows user.
 .                                --> project root directory                  
 ├── module_source_repos.conf     --> module source config file
 ├── dependencies.conf            --> configure all dependencies of this project
+├── reinitialize.sh              --> reinitialize project util（init all git submodules）
 ├── npl_packages                 --> npl packages root directory
 │   ├── main                     --> root dir of NPL main package
 │   └── nwf                      --> root dir of nwf package
