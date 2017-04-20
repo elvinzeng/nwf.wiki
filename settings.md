@@ -7,12 +7,16 @@ local nwf = commonlib.gettable("nwf");
 local config = commonlib.gettable("nwf.config");
 
 config.echoDebugInfo = true;  -- 是否在页面上显示调试信息
+
+local moduleSearchPath = '../nwfModules/nwf_modules/';
+table.insert(nwf.mod_path, 1, moduleSearchPath);
 ```
 ### properties
 | name           | value| type | desc |
 | ------------------- | ------------------ | ------------ |------------ |
 | nwf.config.echoDebugInfo | true/false | boolean | set true to enable echo of debug info in response stream |
 | nwf.config.redirectToErrorPage | true/false | boolean | redirect to error page when errors happen if true, it only valid when nwf.config.echoDebugInfo set to false |
+| nwf.mod_path | path | string array | Each element of this array is a relative path, relative to the root directory of project. Framework will search modules in these path. In the array, the more forward the path, the higher the priority of search. |
 ## www/app_initialized.lua
 this file will load after framework loaded and web server started.
 ### e.g.
