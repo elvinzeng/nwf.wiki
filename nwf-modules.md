@@ -143,3 +143,63 @@ Attention: You need to select a globally unique name for you module, to avoid th
 Commit you directory helloworld of module to directory nwf_modules under the root directory of repository of nwf project, and then send a pull request.
 ## publish to private module source
 Commit you directory helloworld of module to directory nwf_modules under the root directory of repository of your private modules project.
+# debug module on private module source directory
+Through the nwf module mechanism, we can easily extract the public code in the multi-project system, as a separate project is referenced by other projects.
+  
+## scene
+Here is the example of the system I am currently doing. The system is split into five subprojects, the directory structure is as follows:
+
+```
+.
+├── nwf_init.sh
+├── nwfModules
+├── zysy-collector
+├── zysy-company
+├── zysy-consumer
+├── zysy-modules
+└── zysy-platform
+```
+zysy-collector,zysy-company,zysy-consumer,zysy-platform is web project. 
+zysy-modules is a separate project referenced by other web projects. this project is a nwf module repository of some business function module of this system.
+nwfModules is also separate project referenced by other web projects. this project is a nwf module repository of some common function, such as email, sms. 
+## how to debug
+Suppose I would like to directly write code in zysy-modules project, and then directly start the site project will be able to view the effect of the module.
+Then only need to insert the following configuration in the `mvc_settings.lua` of the site project:
+```lua
+local moduleSearchPath = '../zysy-modules/nwf_modules/';
+table.insert(nwf.mod_path, 1, moduleSearchPath);
+```
+By add this configuration, the site will be given priority for zysy-module when loading modules.
+This can be done very easily by debugging the module code. After module code changes, just restart the web project, you can directly preview the latest changes.
+After the module code debugging is completed, and then submit zysy-modules project. And re-install all dependencies of web application before deploy to web server.
+see also [project setting doc](https://github.com/elvinzeng/nwf/wiki/settings)。
+## load
+In order to support this special module debugging method, in the module to load other lua file can not use the `NPL.load` again.
+Because `NPL.load` can not load files with relative paths. To solve this problem, the nwf framework provides a function `load` for loading files in a module by relative path.
+In your module init.lua, if you need to load file under current directory or subdirectory, only need to use the path relative to init.lua as a parameter to load the file.
+e.g.:
+```
+.
+├── db_postgres
+├── helloworld
+│   ├── del.sh
+│   ├── desc.txt
+│   ├── hello.html
+│   ├── HelloModController.lua
+│   ├── HelloModValidator.lua
+│   ├── init.lua
+│   └── install.sh
+└── preload_controller_mod
+
+```
+helloworld/init.lua
+
+```lua
+print("helloworld module init...");
+
+load("HelloModController.lua");
+load("HelloModValidator.lua");
+-- load("aaa/bbb/ccc.lua");
+
+```
+Note that the `load` function can only be used to load files in modules and can not be used in controllers, validators, filters.
