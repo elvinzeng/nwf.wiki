@@ -18,6 +18,7 @@ table.insert(nwf.mod_path, 1, moduleSearchPath);
 | nwf.config.redirectToErrorPage | true/false | boolean | redirect to error page when errors happen if true, it only valid when nwf.config.echoDebugInfo set to false |
 | nwf.mod_path | path | string array | Each element of this array is a relative path, relative to the root directory of project. Framework will search modules in these path. In the array, the more forward the path, the higher the priority of search. |
 | nwf.config.session_cookie_key | session id key | string | session id will persist to cookie with specified key |
+| nwf.config.session_timeout | session timeout seconds | integer | specified session timeout seconds |
 
 ## www/app_initialized.lua
 this file will load after framework loaded and web server started.
