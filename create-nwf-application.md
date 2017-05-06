@@ -36,7 +36,7 @@ git config --global core.autocrlf input
 ├── start.sh                     --> start webserver(linux)
 ├── start_win.bat                --> start webserver(Windows)
 ├── start_win_auto_update.sh     --> run webserver and auto update packages(Windows)
-├── update_packages.sh           --> update packages(linux and Windows)
+├── update_project.sh            --> update packages(linux and Windows)
 └── www                          --> web application source code root dir.
     ├── app_initialized.lua      --> this script will run after website started
     ├── controller               --> controllers
@@ -89,5 +89,5 @@ If you are not familiar with [module](https://github.com/elvinzeng/nwf/wiki/nwf-
 
 # Run Web Server
 * Linux: sh start.sh
-* Windows: run update_packages.sh and then run start_win.bat
+* Windows: run start_win.bat
 * Access "http://localhost:8099/ ". "it works!" means web application is start success.
